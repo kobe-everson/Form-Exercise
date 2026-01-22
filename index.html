@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Form Exercise</title>
+</head>
+<body>
+  <form>
+    <div>
+      <label for="email">Email</label>
+      <input id="email" type="email">
+    </div>
+    <div>
+      <label for="password">Password</label>
+      <input id="password" type="password">
+    </div>
+    <div>
+      <label for="github_username">Github Username</label>
+      <input id="github_username" type="text">
+    </div>
+    <div>
+      <legend>Github Version:</legend>
+
+        <input id="enterprise_version" type="radio" name="version" value="Enterprise">
+        <label for="enterprise_version">Enterprise</label><br>
+
+        <input id="pro_version" type="radio" name="version" value="Pro">
+        <label for="pro_version">Pro</label><br>
+
+        <input id="free_version" type="radio" name="version" value="Free">
+        <label for="free_version">Free</label><br>
+    </div>
+    <div>
+      <label for="remember_me">Remember Me?</label>
+      <input
+      type="checkbox"
+      id="remember_me"
+      name="remember_me"
+      />
+    </div>
+    <div>
+      <button type="submit">Submit</button>
+    </div>
+  </form>
+</body>
+</html>
