@@ -1,45 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <title>Form Exercise</title>
-</head>
-<body>
-  <form>
-    <div>
-      <label for="email">Email</label>
-      <input id="email" type="email">
-    </div>
-    <div>
-      <label for="password">Password</label>
-      <input id="password" type="password">
-    </div>
-    <div>
-      <label for="github_username">Github Username</label>
-      <input id="github_username" type="text">
-    </div>
-    <div>
-      <legend>Github Version:</legend>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Exercise</title>
+  </head>
+  <body>
+    <h1>Login Page</h1>
+    <form>
+      <div>
+        <label for="email">Email</label>
+        <input id="email" type="email">
+      </div>
+      <br>
+      <div>
+        <label for="password">Password</label>
+        <input id="password" type="password">
+      </div>
+      <br>
+      <div>
+        <label for="github_username">Github Username</label>
+        <input id="github_username" type="text">
+      </div>
+      <br>
+      <fieldset>
+        <legend>Github Version:</legend>
 
-        <input id="enterprise_version" type="radio" name="version" value="Enterprise">
-        <label for="enterprise_version">Enterprise</label><br>
+        <input id="enterprise_version" type="radio" name="version" value="enterprise_version">
+        <label for="enterprise_version">Enterprise</label>
 
-        <input id="pro_version" type="radio" name="version" value="Pro">
-        <label for="pro_version">Pro</label><br>
+        <input id="pro_version" type="radio" name="version" value="pro_version">
+        <label for="pro_version">Pro</label>
 
-        <input id="free_version" type="radio" name="version" value="Free">
-        <label for="free_version">Free</label><br>
-    </div>
-    <div>
-      <label for="remember_me">Remember Me?</label>
-      <input
-      type="checkbox"
-      id="remember_me"
-      name="remember_me"
-      />
-    </div>
-    <div>
-      <button type="submit">Submit</button>
-    </div>
-  </form>
-</body>
+        <input id="free_version" type="radio" name="version" value="free_version">
+        <label for="free_version">Free</label>
+      </fieldset>
+      <br>
+      <div>
+        <label for="remember_me">Remember Me?</label>
+        <input
+        type="checkbox"
+        id="remember_me"
+        name="remember_me"
+        />
+      </div>
+      <br>
+      <div>
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+  </body>
 </html>
